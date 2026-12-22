@@ -414,6 +414,52 @@ const ENGINEERING_PROJECTS = [
       },
     ],
   },
+  {
+    title: "Six-Servo Robot Arm",
+    thumbnail: "images/robot-arm-3d.jpg",
+    description:
+      "A 3D-printable desktop arm designed in SOLIDWORKS around hobby " +
+      "servos, with a model you can move in the browser.",
+    steps: [
+      {
+        title: "Move the Arm",
+        embed: "projects/robot-arm-3d.html",
+        link: { href: "projects/robot-arm-3d.html", label: "Open the 3D model full screen" },
+        description:
+          "Drag a link or use the sliders to move each joint. Collisions " +
+          "are on, so the arm stops when it touches the table or itself. " +
+          "The shapes and joint limits come from the SOLIDWORKS assembly. " +
+          "The layout is based on the open-source SO-101 arm by " +
+          "TheRobotStudio.",
+      },
+      {
+        title: "Fitting the Servos",
+        image: "images/robot-arm-exploded.jpg",
+        description:
+          "The parts were redrawn to fit four MG996R servos in the base, " +
+          "shoulder, elbow, and wrist, and two SG90s for the wrist roll and " +
+          "gripper. Keeping the small servos at the far end cuts the weight " +
+          "the shoulder has to lift. Every printed part fits a 220 mm bed.",
+      },
+      {
+        title: "Testing the Design",
+        description:
+          "These are results from the CAD model and calculations. The arm " +
+          "has not been printed yet. The first tests showed it could only " +
+          "pick things up in a 30 mm band, so the elbow and wrist servo " +
+          "horns were turned 40°, which widened that to 80 mm.",
+        table: {
+          headers: ["Check", "Result", "Target", "Status"],
+          rows: [
+            ["Shoulder stall margin, empty", "2.07x", "2x", "good"],
+            ["Shoulder stall margin, 50 g load", "1.49x", "Above 1x", "watch"],
+            ["Highest stress in a printed part", "5.5 MPa", "Under 15 MPa", "good"],
+            ["Stable without bolting down", "0.77", "Above 1", "fail"],
+          ],
+        },
+      },
+    ],
+  },
   // 🔧 UPDATE: add your next project here, e.g.
   // {
   //   title: "Project Name",
